@@ -1,0 +1,45 @@
+
+/* Font */
+body {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+
+/* Variabili */
+:root {
+    --bg1: white;
+    --bg2: black;
+}
+
+.custom-shadow{
+    box-shadow: 2px 2px 5px grey;
+}
+
+/* Buttons */
+.btn-custom{
+  padding: 10px 20px;
+  border-radius: 10px;
+  display: block;
+  margin: auto;
+  margin-top: 20px;
+  background-color: var(--bg1);
+  transition: 0.3s ease-in-out;
+  border: 2px solid var(--bg1);
+}
+
+/* list */
+.card-custom{
+  border-radius: 10px;
+  border: 2px solid var(--bg1);
+  min-height: 10vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+p{
+    padding: 0px;
+    margin: 0px;
+}
